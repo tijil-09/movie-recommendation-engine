@@ -1,21 +1,23 @@
-# NextPick: Movie Recommender
+🚀 Excited to share my Machine Learning project: **Movie Recommendation Engine!** 🎬
 
-Content-based recommendations using TF-IDF and cosine similarity over a hand-made catalogue of 66 movies.
+I developed a recommendation system that suggests movies based on user preferences and movie similarities.
 
-**Tech:** Python, Pandas, Scikit-learn, Streamlit
+**✨ Key Features:**
 
-## Run
+- Personalized movie recommendations
+- Movie similarity analysis
+- Content-based recommendation system
+- Movie suggestions based on selected titles
+- Interactive user experience
+- Easy-to-use recommendation interface
 
-`pip install -r requirements.txt`  
-`streamlit run app.py`  
+**🛠️ Technologies Used:**  
+Python | Pandas | NumPy | Scikit-learn | Streamlit
 
-## Features
+**🌐 Live Application:** [https://movie-recommendation-engine-6mufc2jxpbqyaz2bauzf27.streamlit.app/]
 
-- Light, responsive interface with a cover card for each movie
-- Shows the genres and keywords each match shares with your pick
+This project helped me strengthen my skills in Python programming, data preprocessing, Machine Learning, recommendation systems, and application development.
 
-Setup and deployment steps: [STEPS.md](STEPS.md)
+I'm looking forward to learning more and building new projects!
 
-## Author
-
-Tijil Choudhary
+#Python #MachineLearning #MovieRecommendation #RecommendationSystem #DataScience #Streamlit #ArtificialIntelligence #Projects #LearningByDoing
