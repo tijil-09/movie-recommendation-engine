@@ -1,0 +1,12 @@
+[theme]
+base="light"
+primaryColor="#3B3FE4"
+backgroundColor="#F8F9FD"
+secondaryBackgroundColor="#FFFFFF"
+textColor="#15173A"
+borderColor="#DADCEC"
+baseRadius="12px"
+font="'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+
+[client]
+toolbarMode="minimal"
